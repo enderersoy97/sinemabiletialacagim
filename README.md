@@ -1,4 +1,5 @@
-# Sinema Bileti Alacağım
+# WWW.BRAZZERS.COM
+
 
 [![CI](https://github.com/aardabayram/sinemabiletialacagim/actions/workflows/ci.yml/badge.svg)](https://github.com/aardabayram/sinemabiletialacagim/actions/workflows/ci.yml)
 [![Lisans: MIT](https://img.shields.io/badge/lisans-MIT-green.svg)](LICENSE)
